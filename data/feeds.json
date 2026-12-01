@@ -1,6 +1,13 @@
 {
  "nieuws": [
   {
+   "titel": "Nike sluit akkoord met fiscus over mogelijk ontdoken belastingen",
+   "samenvatting": "Nike heeft een akkoord gesloten met de Bijzondere Belastinginspectie over mogelijk ontdoken belastingen. Het sportmerk zou jarenlang te weinig invoerrechten en btw betaald hebben op producten uit Azië. De belastinginspectie en de douane eisten in totaal 1,5 miljard euro van het bedrijf, maar over het grootste deel daarvan heeft de belastinginspectie dus een akkoord gesloten.",
+   "onderwerp": "Economie",
+   "link": "https://vrtnws.be/p.y317v409W",
+   "score": 9
+  },
+  {
    "titel": "Kristersson opnieuw verkozen als Zweeds premier, ondanks overwinning van links blok",
    "samenvatting": "In Zweden is Ulf Kristersson opnieuw verkozen tot premier. Dat is opmerkelijk, omdat het linkse blok rond oud-premier Magdalena Andersson bij de verkiezingen in september nog een nipte meerderheid behaalde. Toen een linkse coalitie onmogelijk bleek, wist Kristersson alsnog voldoende steun te verzamelen voor een nieuwe minderheidsregering.",
    "onderwerp": "Europa",
@@ -8,18 +15,18 @@
    "score": 8
   },
   {
-   "titel": "Partijvoorzitters en premier De Wever zitten samen na aparte gesprekken: \"Bal ligt nu vooral in kamp van MR\"",
+   "titel": "\"Ze blijven in cirkeltjes draaien\": partijvoorzitters vinden nog geen uitweg uit begrotingsimpasse",
    "samenvatting": "",
    "onderwerp": "Politiek",
    "link": "https://vrtnws.be/p.qENjjnd4X",
    "score": 7
   },
   {
-   "titel": "Rechtse partijen winnen Spaanse verkiezingen, premier Sánchez stapt op als leider van socialistische partij",
-   "samenvatting": "",
+   "titel": "Conservatieve president van Polen dwarsboomt versoepeling abortuswet met veto",
+   "samenvatting": "In Polen komt het toch niet tot een versoepeling van de abortuswetgeving, een van de strengste van Europa. De conservatieve president Karol Nawrocki heeft zijn veto uitgesproken over 2 nieuwe wetsvoorstellen.",
    "onderwerp": "Europa",
-   "link": "https://vrtnws.be/p.11p0ObvLp",
-   "score": 7
+   "link": "https://vrtnws.be/p.0YpkjLq9e",
+   "score": 6
   },
   {
    "titel": "Ziekenhuizen, scholen of hulpdiensten: onder 10 procent van essentiële infrastructuur in België beweegt bodem, zo zit het in jouw regio",
@@ -30,30 +37,23 @@
   },
   {
    "titel": "Lichaam Franse minister na 47 jaar opgegraven voor onderzoek, familie gaat uit van politieke moord",
-   "samenvatting": "In Frankrijk is het lichaam van minister Robert Boulin na 47 jaar opgegraven. Dat laat parket weten. In 1979 werd de man dood teruggevonden in een vijver in het bos van Rambouillet. De politie denkt aan zelfdoding, maar volgens de familie werd hij het slachtoffer van een politieke moord. In 2015 werd het onderzoek heropend.",
+   "samenvatting": "In Frankrijk is het lichaam van minister Robert Boulin na 47 jaar opgegraven. Dat laat het parket weten. In 1979 werd de man dood teruggevonden in een vijver in het bos van Rambouillet. De politie denkt aan zelfdoding, maar volgens de familie werd hij het slachtoffer van een politieke moord. In 2015 werd het onderzoek heropend.",
    "onderwerp": "Justitie",
    "link": "https://vrtnws.be/p.lObjX1wRn",
    "score": 5
   },
   {
-   "titel": "Natuurpunt kapt 3,6 hectare bos in Zelem om oorspronkelijke heide te herstellen: \"Even wennen, maar het resultaat loont\"",
-   "samenvatting": "Natuurpunt gaat 3,6 hectare van het Heesbos in Zelem (Halen) rooien om de oorspronkelijke heide te herstellen. In een ander deel van het bos worden de naaldbomen en andere uitheemse soorten vervangen door streekeigen loofbomen. Natuurpunt wil zo de biodiversiteit van het gebied verbeteren en het beter bestand maken tegen de klimaatverandering.",
-   "onderwerp": "Milieu & Klimaat",
-   "link": "https://vrtnws.be/p.jGkjkYEXk",
-   "score": 4
+   "titel": "Sint-Truiden voert strengere regels in voor minimarkets en dagbladhandels",
+   "samenvatting": "Sint-Truiden gaat vanaf 1 januari nieuwe regels invoeren voor publiek toegankelijke handelszaken. Nieuwe ondernemers moeten zich voortaan eerst aanmelden. Voor minimarkets en dagbladhandels komen er strengere regels. Dat is gisteravond beslist op de gemeenteraad. Het stadsbestuur wil zo ondernemers beter begeleiden en tegelijk waken over de leefbaarheid.",
+   "onderwerp": "Economie",
+   "link": "https://vrtnws.be/p.6KpxD3dYP",
+   "score": 3
   },
   {
-   "titel": "Vlaamse regering investeert 1,8 miljoen euro in nieuwe Zorgcampus Vilvoorde: \"Nood aan Nederlandstalige zorg is groot\"",
-   "samenvatting": "De Vlaamse regering investeert 1,8 miljoen euro uit het Vlaamse Vlaams Randfonds in een nieuwe Zorgcampus in Vilvoorde. De campus komt in het voormalige kantoorgebouw van de FOD Financiën in de Groenstraat, in het centrum van de stad. Op de campus is er ruimte voor verschillende Nederlandstalige zorgorganisaties.",
-   "onderwerp": "Gezondheid",
-   "link": "https://vrtnws.be/p.VLNn73XyV",
-   "score": 4
-  },
-  {
-   "titel": "Turks parket onderzoekt VUB-diploma van oppositieleider İmamoğlu, volgens rector zijn \"alle regels gevolgd\"",
-   "samenvatting": "Het Turkse parket is een onderzoek gestart naar het VUB-diploma van oppositieleider Ekrem İmamoğlu (55), voormalig burgemeester van Istanbul. Volgens het parket zou dat diploma mogelijk vervalst zijn. Het onderzoek komt er nadat de VUB vandaag heeft bekendgemaakt dat İmamoğlu dit jaar een bachelor Business Economics behaalde. De politicus legde de volledige opleiding af vanuit de Turkse gevangenis.",
-   "onderwerp": "Binnenland",
-   "link": "https://vrtnws.be/p.LNWxBXAm7",
+   "titel": "Amerikaans Congres legt Nvidia-topman Huang op de rooster: op deze vragen eisen parlementsleden een antwoord",
+   "samenvatting": "Deze week voelt het Amerikaanse parlement Nvidia-CEO Jensen Huang 2 keer aan de tand over zijn affaire met een Chinese vrouw, die contacten had met de Chinese overheid. En dat wordt wellicht een heus kruisverhoor. Hoe loslippig was Huang zelf over zijn bedrijf? En welke invloed had die buitenechtelijke relatie op zijn eigen beslissingen?",
+   "onderwerp": "Artificiële intelligentie",
+   "link": "https://vrtnws.be/p.QAbn6OD3p",
    "score": 3
   }
  ],
@@ -69,20 +69,16 @@
   {
    "tekst": "We must use time as a tool, not as a couch.",
    "auteur": "John F. Kennedy"
-  },
-  {
-   "tekst": "The best way to have a good idea is to have a lot of ideas.",
-   "auteur": "Linus Pauling"
   }
  ],
  "feitje": {
   "taal": "en",
-  "dag": 30,
-  "maand": "november",
-  "jaar": 2021,
-  "tekst": "Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.",
-  "titel": "Republicanism in Barbados",
-  "uitleg": "On 30 November 2021, Barbados transitioned from a parliamentary constitutional monarchy under the hereditary monarch of Barbados to a parliamentary republic with a ceremonial indirectly elected president as head of state. The prime minister remained head of government while the last governor-general, Dame Sandra Mason, was elected as the country's first president on 20 October 2021, and took office on 30 November 2021."
+  "dag": 1,
+  "maand": "december",
+  "jaar": 1958,
+  "tekst": "The musical Flower Drum Song by Rodgers and Hammerstein premiered on Broadway.",
+  "titel": "Flower Drum Song",
+  "uitleg": "Flower Drum Song was the eighth musical by the team of Rodgers and Hammerstein. It is based on the 1957 novel, The Flower Drum Song, by Chinese-American author C. Y. Lee. It premiered on Broadway in 1958 and was then performed in the West End and on tour. It was adapted for a 1961 musical film."
  },
- "datum": "2026-11-30"
+ "datum": "2026-12-01"
 }
