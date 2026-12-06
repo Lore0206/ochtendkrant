@@ -1,6 +1,20 @@
 {
  "nieuws": [
   {
+   "titel": "Is dit het politieke einde van 'King Bibi', de langstzittende premier van Israël?",
+   "samenvatting": "Benjamin Netanyahu (77) kijkt tegen het einde van zijn premierschap aan, nu zijn grote uitdager Eisenkot zijn nieuwe coalitie aan de president heeft aangekondigd. 'King Bibi' was de voorbije 30 jaar 19 jaar lang premier, de langstzittende sinds de stichting van de staat Israël. Nu wachten hem mogelijk onzekere tijden, met een internationaal aanhoudingsbevel en in eigen land een corruptieproces en wellicht ook een parlementaire onderzoekscommissie. Of komt hij nog een keer terug?",
+   "onderwerp": "Midden-Oosten",
+   "link": "https://vrtnws.be/p.LNW6eaMnk",
+   "score": 8
+  },
+  {
+   "titel": "Wat is de VVSG? En wat doen ze daar? 6 vragen over de Vereniging van Vlaamse Steden en Gemeenten",
+   "samenvatting": "Antwerpen en misschien ook Gent: 2 grote steden herbekijken hun lidmaatschap bij de Vereniging van Vlaamse Steden en Gemeenten (VVSG). In Antwerpen is die beslissing al genomen, in Gent ligt de kwestie nog op de tafel en valt de beslissing ten vroegste in januari. Wat is de VVSG? Wat doet die precies en wat zijn de gevolgen als 2 grote steden beslissen om te vertrekken? 6 vragen en antwoorden.",
+   "onderwerp": "Politiek",
+   "link": "https://vrtnws.be/p.bDoMpboYW",
+   "score": 8
+  },
+  {
    "titel": "Minister Depraetere investeert in noodwoningen voor wie dakloos dreigt te worden",
    "samenvatting": "Vlaams minister van Wonen Melissa Depraetere (Vooruit) investeert 11,2 miljoen euro in de bouw en renovatie van 129 noodwoningen. Die zijn bedoeld voor bijvoorbeeld slachtoffers van huiselijk geweld of een woningbrand. \" Zo kunnen we nog beter en nog meer gezinnen in nood helpen\", zegt Depraetere.",
    "onderwerp": "Politiek",
@@ -15,13 +29,6 @@
    "score": 8
   },
   {
-   "titel": "Eisenkot zal vandaag nieuwe regering zonder Netanyahu aankondigen, melden Israëlische media",
-   "samenvatting": "",
-   "onderwerp": "Midden-Oosten",
-   "link": "https://vrtnws.be/p.GvoaGG9Xd",
-   "score": 7
-  },
-  {
    "titel": "2,8 miljard sterren en een enorm, slapend zwart gat: ESA publiceert meest gedetailleerde kaart van de Melkweg ooit",
    "samenvatting": "Het Europees ruimtevaartagentschap ESA heeft deze week een ongeziene massa aan beelden van de Melkweg vrijgegeven. Die zijn gemaakt door de ruimtesonde Gaia. De beelden vormen samen de meest gedetailleerde kaart van ons sterrenstelsel en enkele nabijgelegen andere sterrenstelsels. Wetenschappers verwachten dat de beelden tot een resem nieuwe ontdekkingen zullen leiden.",
    "onderwerp": "Technologie & Wetenschap",
@@ -29,31 +36,24 @@
    "score": 5
   },
   {
-   "titel": "Drie buitenlanders en 5 Pakistani gedood bij bevrijdingsactie",
-   "samenvatting": "Separatistische strijders hebben op een mijnbouwsite in het zuidwesten van Pakistan 3 buitenlanders en 5 Pakistaanse burgers gedood. Dat heeft de regering gemeld. Ze kondigde ook het einde van de militaire operatie aan.",
-   "onderwerp": "Azië",
-   "link": "https://vrtnws.be/p.lOb3BKexn",
-   "score": 5
+   "titel": "Vliegtuigje met 3 inzittenden stort in zee voor Spaanse kust",
+   "samenvatting": "De Spaanse hulpdiensten zijn een zoekactie gestart naar een klein vliegtuig dat met 3 inzittenden in zee is gestort voor de kust van Galicië, in het noordwesten van Spanje.",
+   "onderwerp": "Europa",
+   "link": "https://vrtnws.be/p.93pmq05Mb",
+   "score": 4
   },
   {
-   "titel": "Jobbeurs in Wondelgem voor werknemers van Plasman, Benteler en Brose: \"Een gesprek zegt veel meer dan een CV\"",
-   "samenvatting": "In het VDAB-opleidingscentrum in Wondelgem, in Gent, is een jobbeurs georganiseerd voor de getroffen medewerkers van autotoeleveranciers Plasman, Benteler en Brose. De arbeiders konden er in gesprek gaan met 28 werkgevers uit de regio. Zo'n 220 werknemers deden dat. \"Wanneer honderden werknemers tegelijk op de Gentse arbeidsmarkt komen, vraagt dat om een open blik\", zegt Evelien Heremans van Randstad RiseSmart.",
-   "onderwerp": "Economie",
-   "link": "https://vrtnws.be/p.BlYNqbjev",
-   "score": 5
-  },
-  {
-   "titel": "Waarom er vroeger in de winter minder eieren waren (en koeien nu groter zijn)",
-   "samenvatting": "Eieren en melk zijn seizoensgebonden producten, maar dat wordt tegenwoordig vaak vergeten. Ook de manier waarop we koeien en varkens fokken en behandelen, is sterk veranderd, waardoor ze ook groter zijn dan vroeger. \"Zeker na de Tweede Wereldoorlog zijn we onze landbouwdieren sterk productief gaan bekijken. Ze moesten ons vooral zoveel mogelijk vlees of melk geven\", zegt professor voedselgeschiedenis Yves Segers.",
-   "onderwerp": "Technologie & Wetenschap",
-   "link": "https://vrtnws.be/p.DYMnlB5nK",
-   "score": 5
-  },
-  {
-   "titel": "18 bestuurders betrapt op drugs of alcohol tijdens grootschalige BOB-controleactie in Brussel",
-   "samenvatting": "De politiezones Brussel Noord en Montgomery hielden gisteravond een gezamenlijke verkeerscontroleactie. In totaal werden 1.131 ademtests afgenomen. 18 bestuurders testten positief op drugs of alcohol. \"Wie drinkt, loopt tegen de lamp\", waarschuwt korpschef Olivier Slosse.",
+   "titel": "Na ontsnapping uit Haren stelt vakbond veiligheid in vraag: gedetineerden krijgen volgens VSOA te veel vrijheid",
+   "samenvatting": "De ontsnapping van Jessica Lancini uit de gevangenis van Haren legt volgens de vakbond VSOA de gebrekkige veiligheid bloot. \"Er is te weinig personeel, dat bovendien onvoldoende is opgeleid\", aldus Ben Peeters, nationaal secretaris van de vakbond. Hoe de vrouw ongemerkt kon vertrekken, is voorlopig nog onduidelijk.",
    "onderwerp": "Justitie",
-   "link": "https://vrtnws.be/p.xZY9yREX9",
+   "link": "https://vrtnws.be/p.11pd7K0pG",
+   "score": 3
+  },
+  {
+   "titel": "Vrouwelijke gedetineerde ontsnapt uit gevangenis van Haren na wissel met dochter tijdens bezoekmoment",
+   "samenvatting": "Jessica Lancini (44), een voormalige psychiater uit Namen die in maart tot 30 jaar cel werd veroordeeld voor de moord op haar ex-man, is ontsnapt uit de gevangenis van Haren. Tijdens een bezoekmoment nam haar minderjarige dochter haar plaats in, waarna Lancini samen met haar nieuwe partner in een auto op de vlucht sloeg.",
+   "onderwerp": "Justitie",
+   "link": "https://vrtnws.be/p.qENvnmKD4",
    "score": 3
   }
  ],
