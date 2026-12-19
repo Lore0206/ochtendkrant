@@ -1,13 +1,6 @@
 {
  "nieuws": [
   {
-   "titel": "Vorige week stonden we aan rand afgrond en nu gaat het ineens over de staatshervorming: hoezo?",
-   "samenvatting": "Tot voor kort waarschuwde premier Bart De Wever (N-VA) dat we best gisteren in plaats van vandaag een begrotingsakkoord nodig hadden om een budgettaire ramp te vermijden. Waarom kiest hij dan nu voor een langere weg via een grondwetsherziening, die vervroegde verkiezingen mogelijk weken vertraagt? We vragen het aan enkele politicologen.",
-   "onderwerp": "Politiek",
-   "link": "https://vrtnws.be/p.KK8JyZpGG",
-   "score": 10
-  },
-  {
    "titel": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
    "samenvatting": "Als er verkiezingen komen in het voorjaar, dan betekent dat opnieuw een extra financiële domper voor de lokale besturen. Zij moeten een deel van de kosten voor de organisatie van een stembusgang immers zelf dragen. Voor een grote stad als Gent komt het neer op ongeveer 1 miljoen euro onverwachte kosten, voor een kleine gemeente als Lierde op 12.000 euro.",
    "onderwerp": "Politiek",
@@ -15,18 +8,18 @@
    "score": 8
   },
   {
-   "titel": "Volvo-deal in Gent is ook goed nieuws voor consument: \"Vooral op vlak van betaalbaarheid\"",
-   "samenvatting": "De gedeeltelijke verkoop van de Volvo-fabriek in Gent aan de Chinese autobouwer Geely is bijzonder goed nieuws voor de toekomst van de fabriek én voor de Europese consument. Dat zegt autojournalist Gert Verhoeven. \"De consument gaat hier de vruchten van plukken, vooral op het vlak van betaalbaarheid.\"",
+   "titel": "6 tips om je bedrijf tijdens de feestdagen te beschermen tegen cyberaanvallen",
+   "samenvatting": "De Nederlandse en Belgische cybersecuritycentra (NCSC en CCB) waarschuwen bedrijven voor cyberaanvallen tijdens de feestdagen. Rond die periode zijn er vaak minder mensen aanwezig op de IT-afdelingen, waardoor bedrijven kwetsbaarder zijn voor cyberaanvallen. Met enkele tips kun je als zaakvoerder het een stuk moeilijker maken voor cybercriminelen om gegevens te stelen.",
    "onderwerp": "Economie",
-   "link": "https://vrtnws.be/p.w70p7bB0E",
+   "link": "https://vrtnws.be/p.ew4WokGVP",
    "score": 7
   },
   {
-   "titel": "Waarom Red Bull niet 'zomaar' 200 miljoen euro in oude Ford-site van Genk investeert",
-   "samenvatting": "Genk moet voor Red Bull tot een belangrijke hub uitgroeien om de groei in West-Europa te ondersteunen. Dat zegt financieel econoom bij KBC Tom Simonts nu de energiedrankreus 200 miljoen euro in de oude Ford-site pompt. \"Het is een investering in de toekomst. Het is een ongezond drankje, maar wel een dat veel winst oplevert.\"",
+   "titel": "Cyberincident bij Bpost raakt ook Bol, PostNL wordt ingeschakeld voor bezorging pakjes",
+   "samenvatting": "Webwinkel Bol heeft door het cyberbeveiligingsincident bij Bpost ook problemen met het verzenden en leveren van pakketjes. Een groot deel van de pakketjes van Bol wordt bezorgd met Bpost. Concurrent PostNL België zal nu een deel van de bezorgingen overnemen. \"We doen er alles aan om ervoor te zorgen dat de kerstcadeaus op tijd onder de boom liggen\", klinkt het bij Bol.",
    "onderwerp": "Economie",
-   "link": "https://vrtnws.be/p.11pV17p8a",
-   "score": 7
+   "link": "https://vrtnws.be/p.M9mqmaMoO",
+   "score": 5
   },
   {
    "titel": "Internationaal geseinde Albanees gearresteerd in Antwerpen",
@@ -55,6 +48,13 @@
    "onderwerp": "Weer",
    "link": "https://vrtnws.be/p.qENV73aOK",
    "score": 5
+  },
+  {
+   "titel": "Elitesoldaat schuldig aan fraude: bijna 350.000 euro verdiend met voorkennis over arrestatie Maduro",
+   "samenvatting": "Een soldaat van de Amerikaanse elitetroepen is schuldig aan fraude, omdat hij had gewed op de val van de Venezolaanse president Nicolás Maduro. Hij maakte zelf deel uit van het team dat Maduro moest oppakken. Hij won met de berekende gok bijna 350.000 euro.",
+   "onderwerp": "Buitenland",
+   "link": "https://vrtnws.be/p.dLR8D3o3e",
+   "score": 4
   }
  ],
  "quotes": [
