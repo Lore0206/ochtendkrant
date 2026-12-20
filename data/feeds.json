@@ -1,11 +1,18 @@
 {
  "nieuws": [
   {
-   "titel": "Verkiezingen in het voorjaar? Onverwachte extra kosten voor lokale besturen",
-   "samenvatting": "Als er verkiezingen komen in het voorjaar, dan betekent dat opnieuw een extra financiële domper voor de lokale besturen. Zij moeten een deel van de kosten voor de organisatie van een stembusgang immers zelf dragen. Voor een grote stad als Gent komt het neer op ongeveer 1 miljoen euro onverwachte kosten, voor een kleine gemeente als Lierde op 12.000 euro.",
-   "onderwerp": "Politiek",
-   "link": "https://vrtnws.be/p.OvkNPWj5B",
+   "titel": "Duizenden Israëli's betogen tegen nieuwe regering-Eisenkot, Netanyahu roept op tot meer protest",
+   "samenvatting": "In Tel Aviv zijn zaterdagavond duizenden aanhangers van voormalig premier Benjamin Netanyahu op straat gekomen om te protesteren tegen de nieuwe regering van Gadi Eisenkot. Het gaat om de grootste betoging sinds Eisenkot eerder deze maand aantrad als premier. Netanyahu roept zijn aanhangers op om te blijven betogen tot de regering valt.",
+   "onderwerp": "Midden-Oosten",
+   "link": "https://vrtnws.be/p.OvkNR77Le",
    "score": 8
+  },
+  {
+   "titel": "Rusland lokt jonge mannen uit Afrika en Latijns-Amerika via AI-programma’s naar front in Oekraïne",
+   "samenvatting": "Rusland zet AI-programma’s in om buitenlandse rekruten te vinden voor de oorlog in Oekraïne. Dat blijkt uit een gezamenlijk onderzoek van Anthropic, Open AI en Meta. Jonge mannen uit Afrika en Latijns-Amerika worden door chatbots en met AI-gemaakte apps verleid om naar Rusland te reizen voor een job als loodgieter of chauffeur. Eenmaal aangekomen, worden ze gemobiliseerd in het leger en naar het front gestuurd.",
+   "onderwerp": "Technologie & Wetenschap",
+   "link": "https://vrtnws.be/p.3BwlxlRX3",
+   "score": 7
   },
   {
    "titel": "6 tips om je bedrijf tijdens de feestdagen te beschermen tegen cyberaanvallen",
@@ -15,7 +22,14 @@
    "score": 7
   },
   {
-   "titel": "\"Niemand is voorbereid op tsunami aan cyberaanvallen\": hoe AI de spelregels heeft veranderd",
+   "titel": "Jordanië hangt 9 mensen op wegens terrorisme: \"Grootste massa-executie sinds 2017\"",
+   "samenvatting": "Jordanië heeft vanochtend 9 mensen geëxecuteerd die veroordeeld waren voor terrorisme. Dat melden staatsmedia. Onder de geëxecuteerden zijn de 3 daders van de aanslag op een Grieks-orthodoxe kerk in de regio Karak.",
+   "onderwerp": "Midden-Oosten",
+   "link": "https://vrtnws.be/p.dLR8EGk0N",
+   "score": 6
+  },
+  {
+   "titel": "De ene cyberaanval na de andere: AI heeft in sneltempo de spelregels veranderd",
    "samenvatting": "Van supermarkten en recyclageparken tot de FOD Financiën en Bpost: nooit eerder zag ons land zoveel cyberaanvallen op zo’n korte periode, stelt het Centrum voor Cybersecurity België. Tegelijkertijd verandert AI in sneltempo de spelregels. \"Niemand is voorbereid op de snelheid waarmee dit evolueert.\"",
    "onderwerp": "Technologie & Wetenschap",
    "link": "https://vrtnws.be/p.RaJ5kQOnA",
@@ -41,23 +55,13 @@
    "onderwerp": "Binnenland",
    "link": "https://vrtnws.be/p.QAbVGpP49",
    "score": 5
-  },
-  {
-   "titel": "Cyberincident bij Bpost raakt ook Bol, PostNL wordt ingeschakeld voor bezorging pakjes",
-   "samenvatting": "Webwinkel Bol heeft door het cyberbeveiligingsincident bij Bpost ook problemen met het verzenden en leveren van pakketjes. Een groot deel van de pakketjes van Bol wordt bezorgd met Bpost. Concurrent PostNL België zal nu een deel van de bezorgingen overnemen. \"We doen er alles aan om ervoor te zorgen dat de kerstcadeaus op tijd onder de boom liggen\", klinkt het bij Bol.",
-   "onderwerp": "Economie",
-   "link": "https://vrtnws.be/p.M9mqmaMoO",
-   "score": 5
-  },
-  {
-   "titel": "Internationaal geseinde Albanees gearresteerd in Antwerpen",
-   "samenvatting": "Op 16 december heeft een eenheid van de Antwerpse politie een 44-jarige Albanees gearresteerd in de Gasstraat. Dat bevestigt de lokale politie. De man werd gezocht als verdachte van een moordaanslag met een autobom in Gjirokastër.",
-   "onderwerp": "Justitie",
-   "link": "https://vrtnws.be/p.BlYR8RJ69",
-   "score": 5
   }
  ],
  "quotes": [
+  {
+   "tekst": "Nurture your minds with great thoughts. To believe in the heroic makes heroes.",
+   "auteur": "Benjamin Disraeli"
+  },
   {
    "tekst": "Shadows cannot see themselves in the mirror of the sun.",
    "auteur": "Evita Peron"
@@ -69,20 +73,16 @@
   {
    "tekst": "The harder I work, the luckier I get.",
    "auteur": "Samuel Goldwyn"
-  },
-  {
-   "tekst": "We are the hero of our own story.",
-   "auteur": "Mary McCarthy"
   }
  ],
  "feitje": {
   "taal": "en",
-  "dag": 19,
+  "dag": 20,
   "maand": "december",
-  "jaar": 1843,
-  "tekst": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
-  "titel": "A Christmas Carol",
-  "uitleg": "A Christmas Carol. In Prose. Being a Ghost Story of Christmas, commonly known as A Christmas Carol, is a novella by Charles Dickens, first published in London by Chapman & Hall in 1843 and illustrated by John Leech. It recounts the story of Ebenezer Scrooge, an elderly miser who is visited by the ghost of his former business partner Jacob Marley and the spirits of Christmas Past, Present and Yet to Come. In the process, Scrooge is transformed into a kinder, gentler man."
+  "jaar": 1852,
+  "tekst": "Led by George Cathcart, British troops defeated Basuto and Taung forces at the Battle of Berea in present-day Lesotho, leading to an offer of peace from King Moshoeshoe I.",
+  "titel": "George Cathcart",
+  "uitleg": "Major-General Sir George Cathcart was a Scottish general of the British Army and diplomat."
  },
- "datum": "2026-12-19"
+ "datum": "2026-12-20"
 }
