@@ -1,11 +1,11 @@
 {
  "nieuws": [
   {
-   "titel": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
-   "samenvatting": "Met zijn kersttoespraak stuurt koning Filip een duidelijke boodschap in de richting van de politiek: sluit compromissen en blijf niet steken in jullie eigen grote gelijk. Velen horen hierin de boodschap die premier Bart De Wever (N-VA) in de Kamer gaf nadat hij het ontslag van zijn regering bij de koning had ingediend. Klopt die vergelijking? We gaan te rade bij 2 Wetstraatwatchers.",
-   "onderwerp": "Politiek",
-   "link": "https://vrtnws.be/p.ew4yQybYP",
-   "score": 10
+   "titel": "Oorlog in Oekraïne leidt tot meer berenaanvallen in Rusland: \"Jagers zijn weg om moederland te verdedigen\"",
+   "samenvatting": "In Rusland is het aantal aanvallen en doden door beren sterk gestegen, onder meer door de oorlog in Oekraïne. Een deel van de jagers die de beren op afstand moesten houden en de populatie onder controle houden, zijn namelijk vertrokken om te vechten in de oorlog tegen Oekraïne. Dit jaar zijn al zeker 87 aanvallen geteld en 35 mensen om het leven gekomen.",
+   "onderwerp": "Rusland",
+   "link": "https://vrtnws.be/p.xZYkNmvR9",
+   "score": 8
   },
   {
    "titel": "Sint-Niklaas heeft nooit pepperballwapens aangevraagd, zegt burgemeester Lieven Dehandschutter",
@@ -22,25 +22,18 @@
    "score": 7
   },
   {
-   "titel": "OCAD waarschuwt voor mogelijke aanslag vanavond tegen defensiebedrijven en verhoogt tijdelijk dreigingsniveau",
+   "titel": "OCAD waarschuwt voor mogelijke aanslag tegen defensiebedrijven en verhoogt tijdelijk dreigingsniveau",
    "samenvatting": "Het Coördinatieorgaan voor de dreigingsanalyse (OCAD) waarschuwt voor een aanslag tegen Belgische defensiebedrijven op kerstavond. Dat meldt Het Nieuwsblad en het nieuws wordt door verschillende bronnen bevestigd aan VRT NWS. \"Dat geen enkele dienst of bedrijf hierover wil communiceren, wijst erop dat de dreiging ernstig wordt genomen\", zegt VRT NWS-journalist Inge Vrancken.",
    "onderwerp": "Binnenland",
    "link": "https://vrtnws.be/p.43pGRNk1k",
    "score": 7
   },
   {
-   "titel": "Energiecentrale 'nieuwe stijl' voor Google in Amerikaanse staat Illinois lokt protest uit",
-   "samenvatting": "Een energiecentrale in de Amerikaanse staat Illinois die datacenters van Google energie gaat leveren, lokt lokaal protest uit. De centrale is er nochtans eentje van het nieuwe type in de strijd tegen de klimaatverstoring: de vrijgekomen CO₂ wordt aan de schouw afgevangen en opgeslagen onder de grond. Maar net dat maakt deel uit van het protest.",
-   "onderwerp": "Technologie & Wetenschap",
-   "link": "https://vrtnws.be/p.ZWKq9Pv9m",
-   "score": 7
-  },
-  {
-   "titel": "Koning spaart kritiek op politici niet na mislukking begrotingsgesprekken: \"Collectief falen had vermeden kunnen worden\"",
-   "samenvatting": "Koning Filip is in zijn traditionele kersttoespraak niet mals voor de politici die er niet in geslaagd zijn een politieke crisis af te wenden. Hij heeft het over een collectief falen van de betrokken politici en partijbelangen, persoonlijke conflicten en misplaatste uitlatingen die het hebben gehaald van de wil om compromissen te sluiten. Daardoor zit het land nu met een ontslagnemende regering.",
-   "onderwerp": "Binnenland",
-   "link": "https://vrtnws.be/p.lOb1OX6Nv",
-   "score": 7
+   "titel": "Canadese banken kampen met tekort aan bankbiljetten na advies om cash in huis te halen",
+   "samenvatting": "In Canada is het op sommige plaatsen moeilijk om aan cashgeld te geraken. Banken kunnen lokaal de toegenomen vraag niet volgen, na een oproep van de overheid om genoeg contant geld in huis te hebben in geval van een noodsituatie zoals een cyberaanval.",
+   "onderwerp": "Buitenland",
+   "link": "https://vrtnws.be/p.qENLddBlW",
+   "score": 6
   },
   {
    "titel": "Na noodtoestand door droogte op eilanden Stille Oceaan: internationale hulp komt op gang",
@@ -54,6 +47,13 @@
    "samenvatting": "Het Hooggerechtshof in Zuid-Korea heeft Chey Tae-won, topman van het conglomeraat SK Group, veroordeeld tot betaling van 944 miljard won (omgerekend meer dan 661 miljoen euro) aan zijn ex-vrouw. De zaak sleept al 9 jaar aan en wordt in de Zuid-Koreaanse media bestempeld als \"de echtscheiding van de eeuw\".",
    "onderwerp": "Azië",
    "link": "https://vrtnws.be/p.0YpG7RVxL",
+   "score": 5
+  },
+  {
+   "titel": "Ook gin-tonickruiden en roze peper teruggeroepen door mogelijk giftige zaden",
+   "samenvatting": "Verdeler K&F De Pauw roept 'Premium botanicals for gin&tonic' en 'Roze peper' van het merk Regional terug omdat er mogelijk giftige zaden inzitten van de niet-toegelaten plant Abrus precatorius. Dat meldt het bedrijf in overleg met het Federaal Agentschap voor de Veiligheid van de Voedselketen (FAVV). Eerder werden andere kruidenproducten van andere verdelers ook al teruggeroepen om dezelfde reden.",
+   "onderwerp": "Binnenland",
+   "link": "https://vrtnws.be/p.lOb1n50Bk",
    "score": 5
   }
  ],
@@ -77,12 +77,12 @@
  ],
  "feitje": {
   "taal": "en",
-  "dag": 24,
+  "dag": 25,
   "maand": "december",
-  "jaar": 2021,
-  "tekst": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
-  "titel": "Tatmadaw",
-  "uitleg": "Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force. The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services. Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units. From 1960s to 1990s, the full official name was the Pyithu Tatmadaw or People's Defence Services. The neutral term for military without the royal connotation is Sit-Tat, and the general term for armed forces is Letnetkai-Tat."
+  "jaar": 2000,
+  "tekst": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+  "titel": "Vladimir Putin",
+  "uitleg": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999."
  },
- "datum": "2026-12-24"
+ "datum": "2026-12-25"
 }
