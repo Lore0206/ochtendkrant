@@ -1,13 +1,6 @@
 {
  "nieuws": [
   {
-   "titel": "Oorlog in Oekraïne leidt tot meer berenaanvallen in Rusland: \"Jagers zijn weg om moederland te verdedigen\"",
-   "samenvatting": "In Rusland is het aantal aanvallen en doden door beren sterk gestegen, onder meer door de oorlog in Oekraïne. Een deel van de jagers die de beren op afstand moesten houden en de populatie onder controle houden, zijn namelijk vertrokken om te vechten in de oorlog tegen Oekraïne. Dit jaar zijn al zeker 87 aanvallen geteld en 35 mensen om het leven gekomen.",
-   "onderwerp": "Rusland",
-   "link": "https://vrtnws.be/p.xZYkNmvR9",
-   "score": 8
-  },
-  {
    "titel": "Israëlische premier Eisenkot wil breken met praktijk van Netanyahu en \"vergaderingen met oppositie herstellen\"",
    "samenvatting": "",
    "onderwerp": "Midden-Oosten",
@@ -15,18 +8,32 @@
    "score": 7
   },
   {
-   "titel": "Straks Amerikaanse feta en gorgonzola in de winkels? Europese industrie vindt nieuwe Amerikaanse wet onaanvaardbaar",
+   "titel": "Komt er een kaasoorlog nu ook Amerikanen parmezaan en camembert mogen maken?",
    "samenvatting": "De Europese voedingsindustrie is boos om een nieuwe Amerikaanse landbouwwet. Die moet het eenvoudiger maken voor Amerikaanse boeren om hun producten te exporteren onder bekende Europese namen, zoals feta, parmezaan en camembert.",
    "onderwerp": "Economie",
    "link": "https://vrtnws.be/p.M9mopPB4y",
    "score": 7
   },
   {
-   "titel": "Canadese banken kampen met tekort aan bankbiljetten na advies om cash in huis te halen",
-   "samenvatting": "In Canada is het op sommige plaatsen moeilijk om aan cashgeld te geraken. Banken kunnen lokaal de toegenomen vraag niet volgen, na een oproep van de overheid om genoeg contant geld in huis te hebben in geval van een noodsituatie zoals een cyberaanval.",
-   "onderwerp": "Buitenland",
-   "link": "https://vrtnws.be/p.qENLddBlW",
+   "titel": "Passagiers van Nederlands cruiseschip spotten Amerikaans oorlogsschip bij Cuba",
+   "samenvatting": "Passagiers van een Nederlands cruiseschip hebben voor de kust van Cuba een Amerikaans marineschip opgemerkt. Ze maakten een video die door het Britse persagentschap Reuters kon worden geverifieerd. De voorbije dagen hintte de Amerikaanse president Donald Trump enkele keren op een mogelijke militaire interventie in Cuba.",
+   "onderwerp": "Latijns-Amerika",
+   "link": "https://vrtnws.be/p.KK8AQLkxL",
    "score": 6
+  },
+  {
+   "titel": "\"Uithangbord van Belgische kolonialisme\": hotel Memling 25 jaar na faillissement van Sabena verkocht",
+   "samenvatting": "Hotel Memling in de Congolese hoofdstad Kinshasa, een van de laatste grote bezittingen van de voormalige luchtvaartmaatschappij Sabena, is verkocht aan Congolese investeerders. Dat heeft curator Christian Van Buggenhout verteld aan de Franstalige krant L'Echo. Met de verkoop komt ook de afhandeling van het faillissement van Sabena, 25 jaar geleden, een stap dichterbij.",
+   "onderwerp": "Economie",
+   "link": "https://vrtnws.be/p.E1dEeRb7e",
+   "score": 5
+  },
+  {
+   "titel": "Minstens 17 doden bij aardverschuivingen na zware regen door El Niño in Ecuador",
+   "samenvatting": "Bij aardverschuivingen in het noorden van Ecuador zijn minstens 17 mensen om het leven gekomen. Die aardverschuivingen zijn veroorzaakt door hevige regen, gelinkt aan het klimaatfenomeen El Niño, zegt de regering. Eerder deze maand werd de noodtoestand afgekondigd.",
+   "onderwerp": "Weer",
+   "link": "https://vrtnws.be/p.ew4ZK3B7K",
+   "score": 5
   },
   {
    "titel": "Verhoogd dreigingsniveau defensiebedrijven blijft van kracht, Francken: \"Geweld zal nog toenemen\"",
@@ -36,7 +43,7 @@
    "score": 5
   },
   {
-   "titel": "AI-kerstfoto's worden massaal gedeeld, professionele fotografen zijn niet bang voor hun job",
+   "titel": "AI-kerstfoto's worden massaal gedeeld, deze 2 professionele fotografen zijn niet bang voor hun job",
    "samenvatting": "Je hebt er onlangs misschien ook eentje in je brievenbus gevonden, of digitaal doorgestuurd gekregen: een kerstfoto van vrienden, familie of kennissen. Maar dan eentje die duidelijk met artificiële intelligentie (AI) is gemaakt. De foto's zijn dus nep, maar wat vinden fotografen daar eigenlijk van? VRT NWS legde het voor aan 2 fotografen.",
    "onderwerp": "Binnenland",
    "link": "https://vrtnws.be/p.xZYkkmM4l",
@@ -48,16 +55,13 @@
    "onderwerp": "Azië",
    "link": "https://vrtnws.be/p.jGk0ZPavE",
    "score": 5
-  },
-  {
-   "titel": "'Klimaatcatastrofe' in Paraguay: dodentol loopt op, tienduizenden naar noodopvang",
-   "samenvatting": "Het noodweer met hevige regen in Paraguay, Zuid-Amerika, heeft al aan zeker 28 mensen het leven gekost. De rivier met dezelfde naam heeft intussen een historisch hoog peil bereikt van 9,02 meter. De hevige regen wordt veroorzaakt door het terugkerende weerfenomeen El Niño, maar de gevolgen zijn deze keer heel groot. Ook in Peru vallen heel wat doden te betreuren.",
-   "onderwerp": "Latijns-Amerika",
-   "link": "https://vrtnws.be/p.QAb8Ma544",
-   "score": 4
   }
  ],
  "quotes": [
+  {
+   "tekst": "You cannot push any one up a ladder unless he be willing to climb a little himself.",
+   "auteur": "Andrew Carnegie"
+  },
   {
    "tekst": "Stay hungry, stay foolish.",
    "auteur": "Steve Jobs"
@@ -69,20 +73,16 @@
   {
    "tekst": "Even death is not to be feared by one who has lived wisely.",
    "auteur": "Buddha"
-  },
-  {
-   "tekst": "If you're going to be crazy, you have to get paid for it or else you're going to be locked up.",
-   "auteur": "Hunter S. Thompson"
   }
  ],
  "feitje": {
   "taal": "en",
-  "dag": 25,
+  "dag": 26,
   "maand": "december",
-  "jaar": 2000,
-  "tekst": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
-  "titel": "Vladimir Putin",
-  "uitleg": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999."
+  "jaar": 2006,
+  "tekst": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+  "titel": "2006 Hengchun earthquakes",
+  "uitleg": "The 2006 Hengchun earthquakes occurred on December 26 at 20:26 and 20:34 local time off the southwest coast of Taiwan in the Luzon Strait, which connects the South China Sea with the Philippine Sea. The International Seismological Centre measured the shocks at 7.0 and 6.9 on the moment magnitude scale. The earthquakes not only caused casualties and building damage, but several submarine communications cables were cut, disrupting telecommunication services in various parts of Asia."
  },
- "datum": "2026-12-25"
+ "datum": "2026-12-26"
 }
