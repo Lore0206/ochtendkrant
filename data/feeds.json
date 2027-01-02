@@ -1,18 +1,11 @@
 {
  "nieuws": [
   {
-   "titel": "\"Arizona-coalitie is nu echt wel dood en begraven\": Verkiezingen dan maar? Of zijn er nog opties?",
-   "samenvatting": "Enkele pogingen onder de waterlijn ten spijt, lijken de feestdagen vooralsnog geen doorbraak te hebben opgeleverd in de politieke impasse. Daarmee is Bart De Wevers eigen deadline - 1 januari - verstreken. Verkiezingen dan maar? Of schudt de ontslagnemende premier toch nog iets uit zijn mouw?",
-   "onderwerp": "Politiek",
-   "link": "https://vrtnws.be/p.7nXaENVZR",
-   "score": 10
-  },
-  {
-   "titel": "Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou?",
-   "samenvatting": "De grootschalige pensioenhervorming van de federale regering, die het voorbije jaar is goedgekeurd, gaat nu echt van start. Wat er nu precies verandert voor jou? Wij maakten nog eens een overzicht van alle grote ingrepen.",
-   "onderwerp": "Economie",
-   "link": "https://vrtnws.be/p.lOqMQQR0o",
-   "score": 9
+   "titel": "Met hun nieuwe aanvallen viseren VS en Israël Mojtaba Khamenei: wie is de mysterieuze opperste leider van Iran?",
+   "samenvatting": "Met hun nieuwe aanvallen op Iran viseren de VS en Israël Mojtaba Khamenei, de hoogste leider van het land. Of hij ook gedood is, wordt nog onderzocht. Mojtaba Khamenei is de zoon van Ali Khamenei, die vorig jaar werd gedood bij het begin van de oorlog. Mojtaba zou bij die diezelfde aanval gewond zijn geraakt. Hij is sindsdien nooit in het openbaar verschenen. Wie is hij?",
+   "onderwerp": "Midden-Oosten",
+   "link": "https://vrtnws.be/p.nwNKWB8BN",
+   "score": 8
   },
   {
    "titel": "Dodentol na Israëlische aanvallen op Gazastrook loopt op tot minstens 18, tienduizenden betogen in Istanbul",
@@ -29,17 +22,24 @@
    "score": 6
   },
   {
+   "titel": "Nog 350.000 gezinnen zonder stroom in Frankrijk na storm Eric, code oranje blijft gelden in 13 departementen",
+   "samenvatting": "Ook vanochtend zitten nog zo'n 350.000 Franse gezinnen zonder stroom na de passage van storm Eric. Er raakten 3 mensen gewond door het slechte weer. De Franse autoriteiten manen hun landgenoten aan om voorzichtig te zijn als ze de weg opgaan.",
+   "onderwerp": "Frankrijk",
+   "link": "https://vrtnws.be/p.43pP57O9D",
+   "score": 5
+  },
+  {
+   "titel": "IN KAART: Overstromingen of kurkdroog, hoe El Niño heel wat landen in zijn greep houdt",
+   "samenvatting": "Op heel wat plekken in de wereld eist het natuurlijke weerfenomeen El Niño, in de hand gewerkt door de klimaatverstoring, een zware tol. Van zware overstromingen en landverschuivingen tot hoge temperaturen en kurkdroog weer: de impact op mens, dier en natuur is groot. Een overzicht.",
+   "onderwerp": "Technologie & Wetenschap",
+   "link": "https://vrtnws.be/p.qEN3p3nGW",
+   "score": 5
+  },
+  {
    "titel": "Illegale raveparty aan de gang in Doische (Namen): \"Nog steeds zo'n 1.000 feestvierders aanwezig\"",
    "samenvatting": "Er zijn nog steeds bijna 1.000 feestvierders aanwezig op de illegale rave in de voormalige kruitfabriek in Doische, in de provincie Namen. Dat heeft burgemeester Pascal Jacquiez bevestigd aan persagentschap Belga. De illegale rave ging gisteren van start.",
    "onderwerp": "Binnenland",
    "link": "https://vrtnws.be/p.43pP5xyKQ",
-   "score": 5
-  },
-  {
-   "titel": "550.000 gezinnen zonder stroom, 3 gewonden en code rood in 2 departementen: storm Eric laat zich stevig voelen in Frankrijk",
-   "samenvatting": "In Frankrijk zaten rond 19 uur 550.000 huishoudens zonder stroom na de doortocht van storm Eric, die onder meer felle winden en hevige regen met zich meebrengt. Er raakten 3 mensen gewond door het slecht weer. De Franse autoriteiten manen hun landgenoten aan om voorzichtig te zijn als ze de weg opgaan.",
-   "onderwerp": "Frankrijk",
-   "link": "https://vrtnws.be/p.43pP57O9D",
    "score": 5
   },
   {
@@ -50,14 +50,18 @@
    "score": 5
   },
   {
-   "titel": "Strenge wet van kracht in Verenigd Koninkrijk: iedereen geboren na 2008 mag nooit meer tabak kopen",
-   "samenvatting": "In het Verenigd Koninkrijk gaat vandaag een streng tabaksverbod in. Voortaan kan niemand die geboren is na 31 december 2008 ooit nog legaal sigaretten en tabak kopen in het land. De Britse regering hoopt dat op die manier de eerste rookvrije generatie ontstaat. Maar de vraag is of de wet ook gemakkelijk zal kunnen worden gehandhaafd.",
-   "onderwerp": "Verenigd Koninkrijk",
-   "link": "https://vrtnws.be/p.8epl7mlDd",
-   "score": 5
+   "titel": "Rattenbestrijders in Oost-Vlaanderen vangen op 2 jaar tijd 20 keer meer bruine ratten door gebruik van klemmen",
+   "samenvatting": "In Oost-Vlaanderen hebben rattenbestrijders in 2026 ongeveer 5.000 bruine ratten gevangen, tegenover 250 in 2024. Dat komt doordat er is overgeschakeld op mechanische bestrijding, zoals klemmen, waardoor de gedode ratten nu wel geteld kunnen worden. \"Ratten die gif eten, sterven niet ter plaatse. Bij klemmen zie je onmiddellijk resultaat en weet je dus hoeveel ratten zijn gevangen\", zegt Karel Van Moer van Rato.",
+   "onderwerp": "Milieu & Klimaat",
+   "link": "https://vrtnws.be/p.APQRwD3xX",
+   "score": 4
   }
  ],
  "quotes": [
+  {
+   "tekst": "Let go of yesterday. Let today be a new beginning and be the best that you can, and you'll get to where God wants you to be.",
+   "auteur": "Joel Osteen"
+  },
   {
    "tekst": "The new year stands before us, like a chapter in a book, waiting to be written. We can help write that story by setting goals.",
    "auteur": "Melody Beattie"
@@ -69,20 +73,16 @@
   {
    "tekst": "The undertaking of a new action brings new strength.",
    "auteur": "Richard L. Evans"
-  },
-  {
-   "tekst": "A penny saved is a penny earned.",
-   "auteur": "Benjamin Franklin"
   }
  ],
  "feitje": {
   "taal": "en",
-  "dag": 1,
+  "dag": 2,
   "maand": "januari",
-  "jaar": 1945,
-  "tekst": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
-  "titel": "World War II",
-  "uitleg": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+  "jaar": 1963,
+  "tekst": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ấp Bắc.",
+  "titel": "Vietnam War",
+  "uitleg": "The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973."
  },
- "datum": "2027-01-01"
+ "datum": "2027-01-02"
 }
